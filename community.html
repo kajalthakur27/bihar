@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Community - Bihar Culture</title>
+  <link rel="stylesheet" href="folk-art.css" />
+
+  <style>
+    .section {
+      max-width: 800px;
+      margin: 32px auto;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      padding: 32px 24px;
+    }
+    .section.no-bg {
+      background: none;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 32px 0 32px 0;
+      max-width: 1100px;
+      min-height: 650px;
+    }
+    .section.no-bg .center-iframe iframe {
+      min-height: 600px;
+      height: 600px;
+      max-width: 1200px;
+    }
+    .section h2,
+    .section label {
+      text-align: center;
+      display: block;
+    }
+    .section form {
+      margin: 0 auto;
+      max-width: 500px;
+    }
+    .section input[type="text"],
+    .section textarea {
+      width: 100%;
+      margin-bottom: 18px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
+    .section button {
+      display: block;
+      margin: 0 auto 20px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <section class="hero">
+  <div class="nav-container">
+    <div class="logo">Bihar Culture</div>
+    <span class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('show')">&#9776;</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="food.html">Food</a>
+      <a href="festival.html">Festivals</a>
+      <a href="folk-art.html">Folk Art</a>
+      <a href="language.html">Language</a>
+      <a href="map.html">Map</a>
+      <a href="community.html">Community</a>
+    </nav>
+  </div>
+      <h1>🌐 Welcome to Our Community Page</h1>
+    </section>
+
+  <div class="section no-bg">
+      <h2>🗣️ Feedback</h2>
+      <div class="center-iframe">
+        <iframe 
+          src="https://form.jotform.com/251392472025453" 
+          width="100%" 
+          height="600" 
+          style="border: none;" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🧠 What Did You Learn?</h2>
+      <form>
+        <label>1. Website ka purpose kya laga?</label>
+        <input type="text" required />
+
+        <label>2. Aapko sabse acha kya laga?</label>
+        <input type="text" />
+
+        <label>3. Kya kuch mushkil tha samajhne mein?</label>
+        <input type="text" />
+
+        <button type="submit">Submit Quiz</button>
+      </form>
+    </div>
+
+    <div class="section">
+      <h2>📸 User Experiences</h2>
+      <p class="testimonial"><strong>Rani:</strong> "Mujhe website se kaafi madad mili, bahut informative hai!"</p>
+      <p class="testimonial"><strong>Rahul:</strong> "Interface simple aur samajhne mein easy hai!"</p>
+    </div>
+
+    <div class="section">
+      <h2>🏆 Cultural Heritage Quiz</h2>
+      <p>Click the button below to start the quiz:</p>
+      <a href="https://quizgecko.com/learn/bihars-cultural-heritage-and-sporting-achievements-quiz-zfvjfh" target="_blank" class="Start-Quiz-btn">Start Quiz</a>
+    </div>
+
+    <div class="section">
+      <h2>📩 Suggestions Box</h2>
+      <form>
+        <label>Aapka sujhav (anonymous):</label>
+        <textarea rows="3"></textarea>
+        <button type="submit">Submit Suggestion</button>
+      </form>
+    </div>
+
+    <div class="section">
+      <h2>💬 Discussion Corner</h2>
+      <p>Humare group mein judein: <a href="#">Join WhatsApp Group</a></p>
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h3>Bihar Cultural Collection</h3>
+        <p>Celebrating the soul of Bihar through its culture, traditions, and heritage.</p>
+        <p>Made with ❤️ by Samta Kumari & Team</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  
+</body>
+</html>
